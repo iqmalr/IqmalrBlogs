@@ -1,4 +1,4 @@
-import { ArticlesContainer } from "@/components/feat/articles";
+import { ArticlesSection } from "@/components/feat/articles";
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
@@ -64,7 +64,7 @@ export function HomePage() {
                         </Button>
                     </div>
 
-                    <ArticlesContainer />
+                    <ArticlesSection />
 
                     <div className="mt-8 text-center md:hidden">
                         <Button variant="outline" className="w-full hover:bg-blue-50 hover:border-blue-300 transition-colors">

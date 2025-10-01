@@ -39,7 +39,7 @@ export default function ArticleDetailPage({ article, jsonLd }: ArticleDetailPage
                     {/*    allowComments={article.allow_comments}*/}
                     {/*/>*/}
                     <CommentsSection
-                        articleId={article.slug} // bisa juga pake article.uuid
+                        articleId={article.slug}
                         allowComments={article.allow_comments}
                     />
                     <RelatedArticles articles={article.related_articles} />

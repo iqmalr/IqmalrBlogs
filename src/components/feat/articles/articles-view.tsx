@@ -10,7 +10,7 @@ type Props = {
     error: string | null;
 };
 
-export function ArticlesPresentational({ articles, loading, error }: Props) {
+export function ArticlesView({ articles, loading, error }: Props) {
     if (loading) return <p>Sedang memuat...</p>;
     if (error) return <p className="text-red-500">{error}</p>;
 

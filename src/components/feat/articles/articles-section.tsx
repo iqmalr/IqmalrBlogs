@@ -1,13 +1,13 @@
 "use client";
-import {ArticlesPresentational} from "@/components/feat/articles/articles-presentational";
+import {ArticlesView} from "@/components/feat/articles/articles-view";
 import {useArticles} from "@/hooks/useArticles";
 
-export function ArticlesContainer() {
+export function ArticlesSection() {
 
     const { articles, loading, error } = useArticles();
 
     return (
-        <ArticlesPresentational
+        <ArticlesView
             articles={articles}
             loading={loading}
             error={error}
