@@ -8,7 +8,6 @@ export function HomePage() {
     return (
         <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50/30">
             <div className="container mx-auto px-4 py-16 max-w-6xl">
-                {/* Hero Section */}
                 <section className="text-center mb-20">
                     <div className="mb-6">
                         <Badge variant="outline" className="mb-4 px-3 py-1 text-sm font-medium border-blue-200 text-blue-700">
@@ -48,7 +47,6 @@ export function HomePage() {
 
                 <Separator className="my-12" />
 
-                {/* Articles Section */}
                 <section>
                     <div className="flex items-center justify-between mb-8">
                         <div>
@@ -68,7 +66,6 @@ export function HomePage() {
 
                     <ArticlesContainer />
 
-                    {/* Mobile View All Button */}
                     <div className="mt-8 text-center md:hidden">
                         <Button variant="outline" className="w-full hover:bg-blue-50 hover:border-blue-300 transition-colors">
                             Lihat Semua Artikel
